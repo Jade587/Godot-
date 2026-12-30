@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://vgc1oyceb560"]
 
-[ext_resource type="Texture2D" uid="uid://cyf02ngsnt2fa" path="res://毕设图片素材/Legacy Collection/Assets/Gothicvania/Characters/mutant-toad/Spritesheets/mutant-toad-idle.png" id="1_gvt7j"]
+[ext_resource type="Texture2D" uid="uid://cyf02ngsnt2fa" path="res://图片素材/Legacy Collection/Assets/Gothicvania/Characters/mutant-toad/Spritesheets/mutant-toad-idle.png" id="1_gvt7j"]
 [ext_resource type="Script" uid="uid://cxvuth6q7y8xe" path="res://青蛙怪.gd" id="1_y35i6"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d1ejv"]

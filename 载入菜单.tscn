@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://club6e2fufncj"]
 
 [ext_resource type="Script" uid="uid://kq2twuwjpb6k" path="res://代码/载入菜单.gd" id="1_6c0ub"]
-[ext_resource type="Texture2D" uid="uid://bvjeiwi5vwsoi" path="res://毕设图片素材/BackDrops/BackDrops/an orange city.png" id="1_vipel"]
+[ext_resource type="Texture2D" uid="uid://bvjeiwi5vwsoi" path="res://图片素材/BackDrops/BackDrops/an orange city.png" id="1_vipel"]
 [ext_resource type="AudioStream" uid="uid://c0poecvgnjdme" path="res://音乐和音效/kulakovka-cyberpunk-music-624631.mp3" id="2_f504i"]
 
 [node name="载入菜单" type="Node2D" unique_id=1721058710]

@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="毕设游戏"
+config/name="行者"
 run/main_scene="uid://cgn31ug7g81xr"
 config/features=PackedStringArray("4.8", "Forward Plus")
 config/icon="res://icon.svg"

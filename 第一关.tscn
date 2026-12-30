@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://d13m17jd6jj4"]
 
-[ext_resource type="Texture2D" uid="uid://d1tqp4eshsuu7" path="res://毕设图片素材/Dead City Parallax BG [Free]/Dead City Parallax BG [Free]/1920X1080/Ephemeral/Ephemeral.png" id="1_d0dus"]
-[ext_resource type="Texture2D" uid="uid://crg5aia2jtt5l" path="res://毕设图片素材/CaveAssetsMaaot/Assets 1024 Cave/Cave - Floor.png" id="2_d07m3"]
+[ext_resource type="Texture2D" uid="uid://d1tqp4eshsuu7" path="res://图片素材/Dead City Parallax BG [Free]/Dead City Parallax BG [Free]/1920X1080/Ephemeral/Ephemeral.png" id="1_d0dus"]
+[ext_resource type="Texture2D" uid="uid://crg5aia2jtt5l" path="res://图片素材/CaveAssetsMaaot/Assets 1024 Cave/Cave - Floor.png" id="2_d07m3"]
 [ext_resource type="PackedScene" uid="uid://b1n0b3pe6y32t" path="res://玩家.tscn" id="2_i2u7w"]
-[ext_resource type="Texture2D" uid="uid://bu4hv3bvn0oy" path="res://毕设图片素材/CaveAssetsMaaot/Assets 1024 Cave/大平台01.png" id="3_wlsjf"]
-[ext_resource type="Texture2D" uid="uid://detg4wfqty0f3" path="res://毕设图片素材/CaveAssetsMaaot/Assets 1024 Cave/大平台竖.png" id="4_8685y"]
+[ext_resource type="Texture2D" uid="uid://bu4hv3bvn0oy" path="res://图片素材/CaveAssetsMaaot/Assets 1024 Cave/大平台01.png" id="3_wlsjf"]
+[ext_resource type="Texture2D" uid="uid://detg4wfqty0f3" path="res://图片素材/CaveAssetsMaaot/Assets 1024 Cave/大平台竖.png" id="4_8685y"]
 [ext_resource type="AudioStream" uid="uid://41wy6dxthmo3" path="res://音乐和音效/atlasaudio-cyberpunk-music-617559.mp3" id="4_hubga"]
 [ext_resource type="PackedScene" uid="uid://vgc1oyceb560" path="res://青蛙怪.tscn" id="7_u8btm"]
 

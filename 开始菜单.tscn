@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://kbv3qk0xno3c" path="res://代码/开始菜单.gd" id="1_u14ax"]
 [ext_resource type="AudioStream" uid="uid://c0poecvgnjdme" path="res://音乐和音效/kulakovka-cyberpunk-music-624631.mp3" id="2_fabg7"]
-[ext_resource type="Texture2D" uid="uid://d1tqp4eshsuu7" path="res://毕设图片素材/Dead City Parallax BG [Free]/Dead City Parallax BG [Free]/1920X1080/Ephemeral/Ephemeral.png" id="2_fkmsx"]
+[ext_resource type="Texture2D" uid="uid://d1tqp4eshsuu7" path="res://图片素材/Dead City Parallax BG [Free]/Dead City Parallax BG [Free]/1920X1080/Ephemeral/Ephemeral.png" id="2_fkmsx"]
 
 [node name="开始菜单" type="Node2D" unique_id=2105710187]
 script = ExtResource("1_u14ax")

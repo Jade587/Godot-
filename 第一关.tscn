@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://d13m17jd6jj4"]
+
+[ext_resource type="Texture2D" uid="uid://d1tqp4eshsuu7" path="res://毕设图片素材/Dead City Parallax BG [Free]/Dead City Parallax BG [Free]/1920X1080/Ephemeral/Ephemeral.png" id="1_d0dus"]
+[ext_resource type="Texture2D" uid="uid://crg5aia2jtt5l" path="res://毕设图片素材/CaveAssetsMaaot/Assets 1024 Cave/Cave - Floor.png" id="2_d07m3"]
+[ext_resource type="PackedScene" uid="uid://b1n0b3pe6y32t" path="res://玩家.tscn" id="2_i2u7w"]
+[ext_resource type="Texture2D" uid="uid://bu4hv3bvn0oy" path="res://毕设图片素材/CaveAssetsMaaot/Assets 1024 Cave/大平台01.png" id="3_wlsjf"]
+[ext_resource type="Texture2D" uid="uid://detg4wfqty0f3" path="res://毕设图片素材/CaveAssetsMaaot/Assets 1024 Cave/大平台竖.png" id="4_8685y"]
+[ext_resource type="AudioStream" uid="uid://41wy6dxthmo3" path="res://音乐和音效/atlasaudio-cyberpunk-music-617559.mp3" id="4_hubga"]
+[ext_resource type="PackedScene" uid="uid://vgc1oyceb560" path="res://青蛙怪.tscn" id="7_u8btm"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vkqoe"]
+size = Vector2(978.0714, 61.822815)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_co6qv"]
+size = Vector2(352.7367, 59.60888)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gjxql"]
+size = Vector2(185.18646, 345.33517)
+
+[node name="第一关" type="Node2D" unique_id=1182524817]
+
+[node name="背景" type="Sprite2D" parent="." unique_id=1001025975]
+position = Vector2(1356, 591)
+scale = Vector2(3.4161458, 2.8)
+texture = ExtResource("1_d0dus")
+
+[node name="平台1" type="Sprite2D" parent="背景" unique_id=1839431672]
+position = Vector2(-679.6107, -237.0824)
+scale = Vector2(0.37380713, 0.27365807)
+texture = ExtResource("2_d07m3")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="背景/平台1" unique_id=561971540]
+position = Vector2(-65.53519, -0.30732727)
+scale = Vector2(1, 0.99999994)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="背景/平台1/CharacterBody2D" unique_id=63253625]
+position = Vector2(10.79834, -0.9687805)
+scale = Vector2(1.0000002, 1.0000002)
+shape = SubResource("RectangleShape2D_vkqoe")
+
+[node name="平台2" type="Sprite2D" parent="背景" unique_id=221858294]
+position = Vector2(-328.14758, -145.35715)
+texture = ExtResource("3_wlsjf")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="背景/平台2" unique_id=165419791]
+position = Vector2(1.4636378, 58.214287)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="背景/平台2/CharacterBody2D" unique_id=774755609]
+position = Vector2(3.5127304, -54.64286)
+shape = SubResource("RectangleShape2D_co6qv")
+
+[node name="平台3" type="Sprite2D" parent="背景" unique_id=893583460]
+position = Vector2(-86.64737, 20.714277)
+scale = Vector2(0.23078471, 0.9121573)
+texture = ExtResource("4_8685y")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="背景/平台3" unique_id=1024262743]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="背景/平台3/CharacterBody2D" unique_id=371093180]
+position = Vector2(19.026001, -5.873047)
+scale = Vector2(0.99999976, 1)
+shape = SubResource("RectangleShape2D_gjxql")
+
+[node name="平台4" type="Sprite2D" parent="背景" unique_id=427410162]
+position = Vector2(244.72023, 153.57144)
+scale = Vector2(1.7692991, 0.5669643)
+texture = ExtResource("3_wlsjf")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="背景/平台4" unique_id=524485139]
+position = Vector2(1.4636378, 58.214287)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="背景/平台4/CharacterBody2D" unique_id=999974123]
+position = Vector2(3.003479, -55.281067)
+scale = Vector2(1, 0.99999994)
+shape = SubResource("RectangleShape2D_co6qv")
+
+[node name="平台5" type="Sprite2D" parent="背景" unique_id=731267388]
+position = Vector2(576.38055, 61.071438)
+scale = Vector2(0.16124137, 0.63658905)
+texture = ExtResource("4_8685y")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="背景/平台5" unique_id=1435901057]
+position = Vector2(219.43335, 1.5661459)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="背景/平台5/CharacterBody2D" unique_id=1931571148]
+position = Vector2(-199.4632, -4.371271)
+scale = Vector2(0.99999976, 1)
+shape = SubResource("RectangleShape2D_gjxql")
+
+[node name="平台6" type="Sprite2D" parent="背景" unique_id=1864144227]
+position = Vector2(166.56201, -16.42857)
+scale = Vector2(1, 0.5446428)
+texture = ExtResource("3_wlsjf")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="背景/平台6" unique_id=532811845]
+position = Vector2(1.4636378, 58.214287)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="背景/平台6/CharacterBody2D" unique_id=1610244045]
+position = Vector2(4.3908925, -54.27986)
+shape = SubResource("RectangleShape2D_co6qv")
+
+[node name="平台7" type="Sprite2D" parent="背景" unique_id=986456851]
+position = Vector2(480.6587, -11.785713)
+scale = Vector2(0.34875742, 0.32589293)
+texture = ExtResource("3_wlsjf")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="背景/平台7" unique_id=654799909]
+position = Vector2(1.4636378, 58.214287)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="背景/平台7/CharacterBody2D" unique_id=1377681106]
+position = Vector2(1.8936074, -53.830738)
+shape = SubResource("RectangleShape2D_co6qv")
+
+[node name="平台8" type="Sprite2D" parent="背景" unique_id=543481905]
+position = Vector2(54.447327, 72.14286)
+scale = Vector2(0.34875742, 0.32589293)
+texture = ExtResource("3_wlsjf")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="背景/平台8" unique_id=2005593276]
+position = Vector2(1.4636378, 58.214287)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="背景/平台8/CharacterBody2D" unique_id=941245516]
+position = Vector2(-4.821045, -54.04608)
+shape = SubResource("RectangleShape2D_co6qv")
+
+[node name="玩家" parent="." unique_id=1804355218 instance=ExtResource("2_i2u7w")]
+position = Vector2(-1094, -277)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=158652407]
+stream = ExtResource("4_hubga")
+autoplay = true
+
+[node name="青蛙怪" parent="." unique_id=1454260770 instance=ExtResource("7_u8btm")]
+position = Vector2(1778, 415)

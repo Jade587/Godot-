@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://cgn31ug7g81xr"]
+
+[ext_resource type="Script" uid="uid://kbv3qk0xno3c" path="res://代码/开始菜单.gd" id="1_u14ax"]
+[ext_resource type="AudioStream" uid="uid://c0poecvgnjdme" path="res://音乐和音效/kulakovka-cyberpunk-music-624631.mp3" id="2_fabg7"]
+[ext_resource type="Texture2D" uid="uid://d1tqp4eshsuu7" path="res://毕设图片素材/Dead City Parallax BG [Free]/Dead City Parallax BG [Free]/1920X1080/Ephemeral/Ephemeral.png" id="2_fkmsx"]
+
+[node name="开始菜单" type="Node2D" unique_id=2105710187]
+script = ExtResource("1_u14ax")
+
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=406657818]
+repeat_size = Vector2(1152, 0)
+autoscroll = Vector2(-60, 0)
+repeat_times = 3
+
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D" unique_id=753164819]
+position = Vector2(582.00006, 328)
+scale = Vector2(0.6156251, 0.6092593)
+texture = ExtResource("2_fkmsx")
+
+[node name="开始" type="Button" parent="." unique_id=478954006]
+offset_left = 401.0
+offset_top = 247.0
+offset_right = 737.0
+offset_bottom = 317.0
+theme_override_font_sizes/font_size = 34
+text = "开始游戏"
+
+[node name="退出" type="Button" parent="." unique_id=38405585]
+offset_left = 403.0
+offset_top = 490.0
+offset_right = 741.0
+offset_bottom = 559.0
+theme_override_font_sizes/font_size = 36
+text = "退出游戏"
+
+[node name="载入" type="Button" parent="." unique_id=1732636651]
+custom_minimum_size = Vector2(-0.055, 0)
+offset_left = 402.0
+offset_top = 331.0
+offset_right = 736.0
+offset_bottom = 401.0
+theme_override_font_sizes/font_size = 32
+text = "载入游戏"
+
+[node name="选项" type="Button" parent="." unique_id=1344073958]
+offset_left = 402.0
+offset_top = 412.0
+offset_right = 739.0
+offset_bottom = 480.0
+theme_override_font_sizes/font_size = 31
+text = "选项"
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=709105448]
+stream = ExtResource("2_fabg7")
+volume_db = -2.197
+autoplay = true
+
+[connection signal="pressed" from="开始" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="退出" to="." method="_on_button_2_pressed"]
+[connection signal="pressed" from="载入" to="." method="_on_载入_pressed"]

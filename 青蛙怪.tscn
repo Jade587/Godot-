@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://vgc1oyceb560"]
+
+[ext_resource type="Texture2D" uid="uid://cyf02ngsnt2fa" path="res://毕设图片素材/Legacy Collection/Assets/Gothicvania/Characters/mutant-toad/Spritesheets/mutant-toad-idle.png" id="1_gvt7j"]
+[ext_resource type="Script" uid="uid://cxvuth6q7y8xe" path="res://青蛙怪.gd" id="1_y35i6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d1ejv"]
+atlas = ExtResource("1_gvt7j")
+region = Rect2(0, 0, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w118c"]
+atlas = ExtResource("1_gvt7j")
+region = Rect2(80, 0, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b7auk"]
+atlas = ExtResource("1_gvt7j")
+region = Rect2(160, 0, 80, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7ssc"]
+atlas = ExtResource("1_gvt7j")
+region = Rect2(240, 0, 80, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_1qmxv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d1ejv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w118c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b7auk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7ssc")
+}],
+"loop": 1,
+"name": &"待机",
+"speed": 7.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fywgo"]
+size = Vector2(49, 36)
+
+[node name="青蛙怪" type="CharacterBody2D" unique_id=1095227865]
+script = ExtResource("1_y35i6")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=232883051]
+sprite_frames = SubResource("SpriteFrames_1qmxv")
+animation = &"待机"
+autoplay = "待机"
+frame = 1
+frame_progress = 0.83061373
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=420745803]
+position = Vector2(-0.5, 14)
+shape = SubResource("RectangleShape2D_fywgo")
